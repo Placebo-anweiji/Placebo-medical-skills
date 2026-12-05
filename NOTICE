@@ -1,0 +1,51 @@
+Copyright 2026 安未稷 / 医学技能库
+Author: 安未稷
+
+医学技能库（Medical Skills）本站原创技能
+https://medical-skills.pages.dev
+
+本仓库收录医学技能库网站中由安未稷（Placebo）署名的原创技能，许可是 Apache License, Version 2.0。它不是整个站点目录：站点上还收录了其他来源的技能，那些内容不在本仓库里。
+
+各技能目录里另有该技能自己的 NOTICE，说明它是全新写作，还是在吸收已公开技能的方法之后重写的。那些 NOTICE 才是各条技能的完整署名。本文件只做仓库一级的汇总，并不取代它们，也不把安未稷或医学技能库写成上游作品或官方数据的著作权人。
+
+---------------------------------------------------------------------------
+1. 本仓库中的新写与汇编
+---------------------------------------------------------------------------
+Copyright 2026 安未稷 / 医学技能库
+Author: 安未稷
+
+下列材料按 Apache License, Version 2.0 提供：各技能目录中由安未稷新写或改编的 SKILL.md 及模板，以及本仓库根目录的说明与许可文件。
+
+目前收录的技能：
+
+- placebo-pubmed-search（Placebo.PubMed 文献检索）
+- placebo-clinical-trials-search（Placebo.临床试验检索）
+- placebo-china-drug-registration（Placebo.药品注册要求检索）
+- placebo-china-pharmacovigilance（Placebo.药物警戒要求检索）
+- placebo-safety-signal-study-design（Placebo.安全信号研究设计）
+- placebo-china-icsr-narrative（Placebo.不良反应病例叙事）
+- placebo-medical-evidence-citation-review（Placebo.医学证据与引用审查）
+- placebo-medical-quick-view（Placebo.医学速览）
+
+其中，placebo-medical-quick-view 是本站全新写作的技能，不是对上游技能包的重写。
+
+---------------------------------------------------------------------------
+2. Open Medical Affairs AI
+---------------------------------------------------------------------------
+Copyright 2026 Open Medical Affairs AI and contributors
+
+若干技能在方法上承接或对照了 Open Medical Affairs AI 已发布的技能（固定提交 006762f50e1ea28580e2965483a2b08a99253284），许可同样是 Apache License, Version 2.0。上游仓库：https://github.com/Open-Medical-Affairs/Medical-Affairs-Skills
+
+本仓库没有把那些上游技能的正文、参考文件或脚本作为运行时依赖复制进来。完整的技能级署名、以及上游 LICENSE 与 NOTICE 原文，见各技能目录中的 NOTICE 和 provenance/licenses/。
+
+上游 NOTICE 还写明：原项目产出的是供有资质的人审阅的草稿，不是医疗器械，不是临床决策支持，也不是监管系统中的正式记录。
+
+---------------------------------------------------------------------------
+3. 袁一哲 nature-skills
+---------------------------------------------------------------------------
+placebo-medical-evidence-citation-review 在派生关系上还涉及 袁一哲的 nature-skills（https://github.com/Yuan1z0825/nature-skills，固定提交 a65a8364b419e05f7d8d5d96842a1ff7e544b1bb），许可是 Apache License, Version 2.0。详细署名见该技能目录中的 NOTICE 和 provenance/licenses/。
+
+---------------------------------------------------------------------------
+4. 官方数据、法规与公开记录 — 不是本仓库的 Apache 作品
+---------------------------------------------------------------------------
+技能正文提到的官方接口、书目记录、试验登记、说明书、法规、公告和词表，仍然属于各自的发布机关或权利人。本仓库不重新分发这些原文，使用时须重新打开各来源当日有效的说明和使用政策。

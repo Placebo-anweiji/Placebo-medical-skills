@@ -1,0 +1,38 @@
+Placebo.医学速览
+placebo-medical-quick-view
+Version 0.4.1
+
+Copyright 2026 安未稷 / 医学技能库
+Author: 安未稷
+Publisher: 医学技能库
+Date: 2026-12-05 (Asia/Shanghai)
+
+This directory is an original published skill for the Medical Skills catalog
+(https://medical-skills.pages.dev). It is not a rewrite of an upstream Open
+Medical Affairs AI skill. Compatibility is 未实测. This package does not claim
+that the skill is better than any other method or that its effect has been
+measured in a real assistant product.
+
+---------------------------------------------------------------------------
+1. Original skill text and package materials
+---------------------------------------------------------------------------
+Author: 安未稷
+Publisher: 医学技能库
+
+The entry SKILL.md, templates/, README.md, PROVENANCE.md, this NOTICE,
+DISCLAIMER.md, THIRD-PARTY-NOTICES.md, MODIFICATIONS.md, and VERSION are
+new text in version 0.4.0, building on the frozen offline draft of
+2026-12-05. Those materials and the compilation of this directory are
+offered under the Apache License, Version 2.0.
+
+Copyright 2026 安未稷 / 医学技能库 applies to these materials and to the
+compilation of this directory.
+
+---------------------------------------------------------------------------
+2. Official sources named in the skill — not Apache works of this package
+---------------------------------------------------------------------------
+Regulatory texts, drug labels, trial records, journal articles, and other
+public sources that the skill tells the assistant to open remain with their
+respective publishers and agencies. This package does not redistribute those
+records and does not name 医学技能库 as their copyright holder. Re-open each
+source's current terms before use.
